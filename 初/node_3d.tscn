@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dy0ivqqj3mnjj"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_mfcsi"]
+
+[node name="Node3D" type="Node3D" unique_id=1707596991]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=902842178]
+mesh = SubResource("BoxMesh_mfcsi")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=2001159272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=707706326]
